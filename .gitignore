@@ -27,3 +27,7 @@ codekit-config.json
 .sass-cache
 _asset_bundler_cache
 _site
+
+# Local secrets and caches
+velog_token.json
+__pycache__/
